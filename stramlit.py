@@ -1,0 +1,12 @@
+import streamlit as st
+st.title("Hello, Streamlit!")
+st.header("This is a header")
+st.subheader("This is a subheader")
+st.text("This is some text.")
+st.markdown("This is **markdown** text.")
+st.success("This is a success message.")
+st.info("This is an info message.") 
+st.warning("This is a warning message.")
+st.error("This is an error message.")
+st.write("This is a write message.")
+exp = ZeroDivisionError("division by zero") 
